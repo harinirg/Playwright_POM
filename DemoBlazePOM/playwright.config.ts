@@ -27,10 +27,9 @@ export default defineConfig({
 
   // Add reporters here
   reporter: [
-    ['html', { open: 'always' }]
-    //['allure-playwright']
-  ],
-  //testMatch:["tests/checkbox.test.ts"],
+  ['html', { open: 'always' }],
+  ['allure-playwright']
+],//testMatch:["tests/checkbox.test.ts"],
 
   use: {
 
