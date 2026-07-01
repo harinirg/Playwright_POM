@@ -1,0 +1,10 @@
+{
+    "validUser": {
+        "firstname": "Harini",
+        "lastname": "RG",
+        "email":"harinirg.2610@gmail.com",
+        "telephone": "9876543210",
+        "password": "Password@123",
+        "confirmPassword": "Password@123"
+    }
+}

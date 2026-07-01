@@ -1,0 +1,3 @@
+type,username,password
+valid,Admin,admin
+invalid,Admin,wrongpassword

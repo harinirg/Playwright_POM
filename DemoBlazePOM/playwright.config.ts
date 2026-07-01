@@ -5,8 +5,10 @@ import dotenv from 'dotenv';
  * https://github.com/motdotla/dotenv
  */
 //import path from 'path';
+const envName=process.env.ENV||'qa';
+dotenv.config({path:`./env/.env.${envName}`})
 //dotenv.config({ path: path.resolve(__dirname, '.env') });
-dotenv.config({path: './env/.env.qa'});
+//dotenv.config({path: './env/.env.qa'});
 /**
  * See https://playwright.dev/docs/test-configuration.
  */

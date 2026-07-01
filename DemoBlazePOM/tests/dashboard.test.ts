@@ -5,8 +5,8 @@ test.describe('Login Test',()=>{
         await loginPage.navigate();
         await loginPage.login(loginData.validUser.username,loginData.validUser.password);
     })
-    test("logout",async({loginPage,logoutPage})=>{
-        await logoutPage.Logout();
+    test("logout",async({loginPage,dashboardPage})=>{
+        await dashboardPage.Logout();
         await expect(loginPage.loginbutton).toBeVisible();
     })
 })

@@ -1,5 +1,5 @@
 import {Page,Locator} from "@playwright/test"
-export class LogoutPage{
+export class DashboardPage{
     readonly page:Page;
     readonly logout:Locator;
     constructor(page:Page){
